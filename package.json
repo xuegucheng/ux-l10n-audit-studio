@@ -1,0 +1,37 @@
+{
+  "name": "ux-l10n-audit-studio",
+  "version": "1.0.0",
+  "description": "Offline screenshot annotation and bilingual UX audit reports for Simplified Chinese localization",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "smoke": "node smoke.cjs"
+  },
+  "keywords": [
+    "ux-audit",
+    "localization",
+    "offline-first",
+    "screenshot-annotation"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

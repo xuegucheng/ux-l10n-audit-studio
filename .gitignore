@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.local
+.env*
+*.log
+.DS_Store
+Thumbs.db
+audit_session*.json
+ux_audit_*
+audit_summary_*
+*.png
+*.jpg
+*.jpeg
+*.webp

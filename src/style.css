@@ -1,0 +1,399 @@
+@import "tailwindcss";
+:root {
+  font:
+    14px/1.5 Inter,
+    "Segoe UI",
+    "Microsoft YaHei",
+    sans-serif;
+  color: #202338;
+  background: #f6f7fb;
+  --purple: #6046d9;
+  --line: #e2e4ef;
+}
+.wrap {
+  width: min(1150px, 93%);
+  margin: auto;
+}
+.privacy,
+button,
+h2,
+footer,
+.heading,
+.export,
+.compare,
+.scope,
+.totals,
+.legend,
+.legend span,
+.logo,
+.drop,
+nav i {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.privacy {
+  justify-content: center;
+  background: #def6ec;
+  color: #12694e;
+  font-weight: 600;
+  padding: 8px;
+  font-size: 13px;
+}
+header {
+  background: white;
+  border-bottom: 1px solid var(--line);
+  padding: 17px 0;
+}
+svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+.logo {
+  background: var(--purple);
+  color: white;
+  border-radius: 11px;
+  padding: 8px;
+}
+.logo svg {
+  width: 23px;
+  height: 23px;
+}
+button {
+  border: 1px solid #dce0eb;
+  border-radius: 9px;
+  padding: 10px 15px;
+  background: white;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  justify-content: center;
+  transition: 0.15s;
+}
+button:hover,
+.on {
+  background: #f1eeff;
+  color: var(--purple);
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.primary,
+.primary:hover,
+.toast {
+  background: var(--purple);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 3px 7px #34258520;
+}
+.primary:hover {
+  background: #5038bf;
+}
+.plain,
+.link,
+.item {
+  border: 0;
+}
+.muted,
+p,
+small,
+.legend {
+  color: #697187;
+}
+small {
+  font-size: 12px;
+}
+nav {
+  display: flex;
+  margin: 28px 0;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 6px;
+  border-radius: 14px;
+  gap: 5px;
+}
+nav button {
+  flex: auto;
+  border: none;
+  color: #656b80;
+  padding: 11px 5px;
+  font-size: 14px;
+}
+nav i {
+  font-style: normal;
+  font-size: 13px;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background: #eef0f6;
+  border-radius: 50%;
+}
+.active,
+.compare,
+.drop {
+  background: #f0edff;
+  color: var(--purple);
+}
+.active i {
+  background: var(--purple);
+  color: white;
+}
+.heading,
+footer,
+.export {
+  flex-wrap: wrap;
+}
+.heading {
+  margin-bottom: 22px;
+}
+h1 {
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+h2 {
+  font-weight: 650;
+  font-size: 17px;
+}
+h2 svg,
+.export > svg {
+  color: var(--purple);
+  width: 21px;
+  height: 21px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(390px, 1fr);
+  gap: 22px;
+}
+.reverse {
+  grid-template-columns: 255px minmax(0, 1fr);
+}
+.panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 3px 8px #1e215004;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.fields {
+  margin: 22px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+label {
+  font-size: 13px;
+  font-weight: 600;
+}
+input:not([hidden]),
+textarea,
+select {
+  display: block;
+  width: 100%;
+  border: 1px solid #d9deea;
+  border-radius: 8px;
+  font-weight: 400;
+  font-size: 14px;
+  padding: 10px 12px;
+  margin-top: 6px;
+  outline-color: var(--purple);
+  background: white;
+}
+.scope {
+  align-items: start;
+  font-size: 13px;
+  padding: 14px;
+  color: #555679;
+  background: #f5f5fc;
+  border-radius: 9px;
+}
+.scope svg {
+  color: var(--purple);
+}
+.totals {
+  margin: 15px 0 9px;
+  color: #646c83;
+}
+.totals strong {
+  font-size: 34px;
+  letter-spacing: -1px;
+  color: #171932;
+}
+.totals svg {
+  margin-left: auto;
+}
+.High {
+  --c: #eb5969;
+  --fg: #be3049;
+  --bg: #ffedf0;
+}
+.Medium {
+  --c: #f4ac40;
+  --fg: #995500;
+  --bg: #fff4dd;
+}
+.Low {
+  --c: #6792ee;
+  --fg: #335599;
+  --bg: #eef3ff;
+}
+.Pass {
+  --c: #29b38a;
+  --fg: #09795a;
+  --bg: #def8ee;
+}
+.bar {
+  display: flex;
+  overflow: hidden;
+  border-radius: 6px;
+  height: 9px;
+  background: #eee;
+}
+.bar div,
+.legend i {
+  background: var(--c);
+}
+.legend {
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.legend span {
+  gap: 5px;
+}
+.legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.legend b {
+  color: #292a40;
+}
+.link {
+  color: var(--purple);
+  padding: 3px;
+}
+.item,
+.asset {
+  width: 100%;
+  justify-content: space-between;
+}
+.item {
+  border-top: 1px solid #eff0f6;
+  padding: 14px 0;
+  border-radius: 0;
+}
+.item svg {
+  color: #9297a8;
+}
+.pill {
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+footer {
+  margin: 22px 0 40px;
+}
+footer .primary {
+  padding: 13px 22px;
+  font-size: 14px;
+}
+.drop {
+  cursor: pointer;
+  flex-direction: column;
+  padding: 30px 8px;
+  border: 1px dashed #aaa0ee;
+  border-radius: 12px;
+}
+.asset {
+  margin-top: 10px;
+}
+dialog {
+  margin: auto;
+  width: min(680px, 94%);
+  border-radius: 16px;
+}
+dialog::backdrop {
+  background: #1e203970;
+}
+.compare,
+.export {
+  padding: 18px 12px;
+  margin-top: 14px;
+  gap: 16px;
+}
+.compare {
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+.compare small {
+  display: block;
+}
+.export {
+  border-top: 1px solid var(--line);
+}
+.toast {
+  position: fixed;
+  top: 18px;
+  right: 20px;
+  padding: 12px;
+  border-radius: 10px;
+}
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 100%;
+  }
+  nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  nav button {
+    font-size: 12px;
+    flex-direction: column;
+  }
+  .heading div {
+    width: 100%;
+  }
+  .panel {
+    padding: 17px;
+  }
+  .plain {
+    padding: 6px;
+  }
+  .privacy {
+    text-align: center;
+  }
+  footer small {
+    width: 100%;
+  }
+}
+@media (max-width: 550px) {
+  .fields {
+    grid-template-columns: 100%;
+  }
+  .item {
+    gap: 5px;
+    font-size: 12px;
+  }
+  .legend {
+    gap: 4px;
+  }
+  header strong {
+    width: 75%;
+  }
+  .plain {
+    font-size: 11px;
+  }
+  .wrap {
+    width: 94%;
+  }
+}
